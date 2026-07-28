@@ -16,3 +16,8 @@ A modern, accessible, and SEO-optimized marketing website for a fictional B2B Sa
 - ✅ Interactive pricing toggle (monthly/annual)
 
 ## 📁 Project Structure
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/532f5110-bc03-4015-a8ee-56c9fa82a326" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/45b9c80d-2f8c-4820-a15c-18c794f8dc16" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/8a886c0e-4c72-4add-9274-1bc0d3abe518" />
+
+
